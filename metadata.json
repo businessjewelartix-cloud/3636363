@@ -1,0 +1,8 @@
+
+{
+  "name": "Jewelry Stylist AI",
+  "description": "Transform jewelry photos into lifestyle portraits. Upload an image of a piece of jewelry and see it modeled in a professional, high-quality setting using the power of Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
